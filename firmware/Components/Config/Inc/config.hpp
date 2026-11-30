@@ -225,7 +225,7 @@ namespace PUTM
         persistent size_t EVENT_LOGGER_SIZE { 2 * 1024U };
 
         /* JSON size buffer */
-        persistent size_t TX_JSON_BUFFER_SIZE { 12 * 1024U };
+        persistent size_t TX_JSON_BUFFER_SIZE{16 * 1024U};
         persistent size_t RX_JSON_BUFFER_SIZE { 1024U };
         persistent size_t RX_UART_BUFFER_SIZE { 128U };
 
